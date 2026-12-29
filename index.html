@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>دليل ثيم سدى عباية</title>
+<meta name="description" content="دليل استخدام ثيم سدى عباية لمتاجر العبايات على سلة: تركيب الثيم، وترتيب الصفحة الرئيسية، وتجهيز صور الموديل، والمنتجات والمقاسات، وحل المشاكل.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="img/icon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--tone:#e6d9e2;--night:#17161c;
+--bg:light-dark(#fff,#17161c);--ink:light-dark(#17161c,#f4f1ee);--mut:light-dark(#4b4754,#bdb7c4);--line:light-dark(#d9d5dc,#3a3741);--soft:light-dark(#f6f3f1,#201e26);--gold:light-dark(#83632f,#d3ae6d);--bad:light-dark(#a3261c,#ff9a8c);
+--head:"El Messiri",Georgia,serif}
+@supports not (color:light-dark(#000,#fff)){:root{color-scheme:light;--bg:#fff;--ink:#17161c;--mut:#4b4754;--line:#d9d5dc;--soft:#f6f3f1;--gold:#83632f;--bad:#a3261c}}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.75 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.25;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.4vw,60px);font-weight:700}
+h2{font-size:clamp(30px,3.6vw,44px)}
+h3{font-size:clamp(22px,2.2vw,27px)}
+p,ul,ol,dl,figure{margin:0}
+a{color:inherit;text-underline-offset:5px}
+b,strong,dt{font-weight:600}
+img{display:block;max-width:100%;height:auto}
+p{text-wrap:pretty}
+section>div,header>div,footer>div{max-width:1200px;margin:auto;padding:clamp(52px,7vw,92px) clamp(18px,4vw,48px)}
+.lead{max-width:62ch;margin-top:14px;color:var(--mut)}
+.soft{background:var(--soft)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+/* section links */
+nav{position:relative;z-index:5;background:var(--tone);color:var(--night);transition:background-color .5s}
+nav>div{max-width:1200px;margin:auto;padding:10px clamp(18px,4vw,48px);display:flex;align-items:center;gap:26px}
+nav img{height:46px;width:auto}
+.scroll{overflow-x:auto;scrollbar-width:none;display:flex;gap:4px}
+.scroll a{flex:none;padding:10px 12px;border-radius:99px;font-size:16px;text-decoration:none}
+.scroll a:hover{background:#17161c14}
+@media(min-width:900px){nav{position:sticky;top:0}}
+@media(max-width:899px){nav>div{flex-direction:column;align-items:stretch;gap:6px;padding-bottom:4px}nav img{align-self:flex-start}.scroll{margin-inline:-18px;padding-inline:8px}}
+
+/* first screen */
+header{background:var(--tone);color:var(--night);overflow:hidden;transition:background-color .5s}
+header>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:32px;align-items:center;padding-block:clamp(24px,4vw,44px) 0}
+header .lead{color:#3d3946;font-size:19px;max-width:44ch}
+.go{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:0 26px;border:1.5px solid currentColor;border-radius:99px;background:none;color:inherit;font:600 17px/1 inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+.btn.full{background:var(--night);border-color:var(--night);color:#fff}
+.btn.small{min-height:44px;padding:0 18px;font-size:15px}
+.dots{display:flex;align-items:center;gap:8px;margin-top:30px}
+.dots button{width:46px;height:46px;border-radius:50%;border:3px solid #fff;padding:0;cursor:pointer;background:50% 45%/380%;box-shadow:0 1px 6px #17161c2e}
+.dots button[aria-pressed=true]{box-shadow:0 0 0 2.5px var(--night)}
+.dots span{margin-inline-start:6px;font-size:16px;white-space:nowrap}
+.pair{position:relative;height:clamp(430px,56vw,640px)}
+.pair .rod{position:absolute;top:22px;inset-inline:47% -40vw;height:9px;border-radius:9px;background:linear-gradient(#f3dcae,#a88a5c 45%,#6d5330)}
+.pair figure{position:absolute}
+.pair .w{inset-inline-start:4%;top:26px;bottom:58px;width:40%}
+.pair .h{inset-inline-end:2%;top:17px;height:80%;width:50%}
+.pair .w img{height:100%;width:auto;margin:auto;position:relative}
+.pair .w::before,.floor::before{content:"";position:absolute;bottom:-1.2%;left:12%;right:12%;height:5%;border-radius:50%;background:radial-gradient(#17161c4d,#17161c00 70%)}
+.pair p{position:absolute;bottom:14px;text-align:center;font-size:16px;font-weight:600}
+.pair p.a{inset-inline-start:4%;width:40%}.pair p.c{inset-inline-end:2%;width:50%}
+@media(max-width:760px){header>div{grid-template-columns:minmax(0,1fr);gap:18px}.pair{height:450px}}
+@media(max-width:380px){.dots{gap:6px}.dots button{width:42px;height:42px}.pair p{font-size:14px;white-space:nowrap}}
+
+/* the theme's hanger, drawn over a hung photo: --h is the photo's height */
+.hang{display:flow-root;position:relative;height:100%;width:max-content;margin:auto;--u:calc(var(--h)/4)}
+.hang svg{position:absolute;top:0;left:calc(50% - var(--u)*.55);width:calc(var(--u)*1.1);height:calc(var(--u)*.56);overflow:visible}
+.hang svg path:first-child{fill:#b8996a}.hang svg path+path{fill:none;stroke:#a5875a;stroke-width:3.4;stroke-linecap:round}
+.hang img{position:relative;height:var(--h);width:auto;max-width:none;margin-top:calc(var(--u)*.29)}
+
+/* steps, ticks, fields */
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(36px,6vw,80px)}
+ol{list-style:none;padding:0;counter-reset:n;margin-top:24px}
+ol li{counter-increment:n;position:relative;padding-inline-start:54px;padding-bottom:20px}
+ol li::before{content:counter(n);position:absolute;inset-inline-start:0;top:-1px;width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:600 18px/1 var(--head);padding-top:4px}
+ol li:not(:last-child)::after{content:"";position:absolute;inset-inline-start:17px;top:40px;bottom:4px;width:2px;background:var(--line)}
+.tick{list-style:none;padding:0;margin-top:18px}
+.tick label{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line);cursor:pointer}
+.tick input{appearance:none;flex:none;width:26px;height:26px;margin:2px 0 0;border:1.5px solid var(--mut);border-radius:8px;cursor:pointer;background:50%/18px no-repeat}
+.tick input:checked{border-color:var(--ink);background-color:var(--ink);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 10.5l4 4 8-9' fill='none' stroke='%23a88a5c' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.tick input:checked+span{color:var(--mut)}
+.dots2,.b{padding-inline-start:20px}.b li{padding-block:5px}.b li::marker{color:var(--gold)}
+.path{font-weight:600}.path i{font-style:normal;color:var(--gold);padding-inline:7px}
+dl.f{border-top:1px solid var(--line)}
+dl.f>div{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:4px 28px;padding:13px 0;border-bottom:1px solid var(--line)}
+dd{margin:0;color:var(--mut)}dd b{color:var(--ink)}
+@media(max-width:600px){dl.f>div{grid-template-columns:minmax(0,1fr)}}
+.block{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:24px clamp(28px,5vw,72px);margin-top:clamp(44px,6vw,72px);align-items:start}
+.block>div:first-child p{color:var(--mut);margin-top:8px}
+@media(max-width:860px){.block{grid-template-columns:minmax(0,1fr)}}
+.panel{margin-top:20px;width:min(100%,320px);border-radius:16px;border:1px solid var(--line);overflow:hidden}
+
+/* the home page, as four phone screens */
+.phones{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,240px);gap:26px;margin-top:36px}
+.phones figure{display:grid;gap:12px;align-content:start}
+.phones .screen{aspect-ratio:390/844;border-radius:28px;border:6px solid #17161c;overflow:hidden;background:var(--tone);position:relative}
+:root[data-theme=dark] .phones .screen{border-color:#000}
+.phones img{width:100%;height:100%;object-fit:cover;object-position:top}
+figcaption{font-size:16px;line-height:1.6;color:var(--mut)}figcaption b{display:block;color:var(--ink)}
+@media(max-width:760px){.phones{grid-auto-columns:min(62%,250px);overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-18px;padding-inline:18px;scroll-padding-inline:18px}.phones figure{scroll-snap-align:start}}
+
+/* photos */
+table{width:100%;border-collapse:collapse;margin-top:26px}
+th,td{text-align:start;vertical-align:top;padding:13px 12px;border-bottom:1px solid var(--line)}
+thead th{font-family:var(--head);font-size:20px}tbody th{font-weight:400;color:var(--mut);white-space:nowrap}
+#photos h3{margin-top:clamp(44px,6vw,68px)}
+#photos h3+p{margin-top:10px;max-width:70ch;color:var(--mut)}
+.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 16px;margin-top:22px}
+@media(max-width:860px){.shots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.shots .s{container-type:inline-size;position:relative;aspect-ratio:4/5;border-radius:18px;background:var(--tone);overflow:hidden;transition:background-color .5s}
+.shots .fr{position:absolute;left:50%;transform:translateX(-50%);outline:1.5px dashed #17161c80;outline-offset:0}
+.shots .fr img{width:100%;height:100%;max-width:none;object-fit:contain}
+.shots .hang.one{position:absolute;left:0;right:0;top:11%;height:74%;width:auto}
+.shots .hang.one svg{width:22cqw;height:11.2cqw;left:calc(50% - 11cqw)}
+.shots .old{position:absolute;top:0;left:22%;width:56%}.shots .old path:first-child{fill:#8d8a93}.shots .old path+path{fill:none;stroke:#6f6b76;stroke-width:3.4;stroke-linecap:round}
+.shots .s hr{position:absolute;inset-inline:0;bottom:11%;margin:0;border:0;border-top:1.5px solid #17161c59}
+.v{display:flex;gap:9px;align-items:flex-start;margin-top:10px;font-size:16px;line-height:1.6}
+.v::before{content:"";flex:none;width:24px;height:24px;margin-top:1px;border-radius:50%;background:var(--ink) 50%/14px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 10.5l4 4 8-9' fill='none' stroke='%23b8925a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.v.no::before{background-color:var(--bad);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 5l10 10M15 5L5 15' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E")}
+:root[data-theme=dark] .v.no::before{background-color:#c4483b}
+.tones{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:22px;border-radius:18px;overflow:hidden}
+.tones button{border:0;padding:20px 16px;min-height:118px;color:var(--night);font:inherit;text-align:start;cursor:pointer;display:grid;align-content:space-between;gap:18px}
+.tones button:focus-visible{outline-offset:-5px;outline-color:#17161c}
+@media(max-width:700px){.tones{grid-template-columns:minmax(0,1fr)}.tones button{min-height:60px;padding-block:14px;grid-template-columns:1fr auto;align-items:center}}
+.tones code{direction:ltr;text-align:start;font:500 16px/1.4 ui-monospace,Consolas,monospace}
+
+/* photo check */
+.check{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:0;margin-top:22px;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:var(--bg)}
+.stage{position:relative;min-height:480px;background:var(--see,#e6d9e2);transition:background-color .4s;overflow:hidden}
+.stage .fr{position:absolute;bottom:44px;left:50%;transform:translateX(-50%);height:390px;width:max-content;max-width:100%}
+.stage .fr>img{height:100%;width:auto;max-width:none;margin:auto}
+.stage hr{position:absolute;inset-inline:0;bottom:44px;margin:0;border:0;border-top:1.5px solid #17161c40}
+.stage .hang{position:absolute;top:24px;left:50%;transform:translateX(-50%);height:auto;--h:380px}
+.stage .bar{position:absolute;top:20px;inset-inline:0;height:7px;background:linear-gradient(#f3dcae,#a88a5c 45%,#6d5330)}
+.side{padding:clamp(20px,3vw,34px)}
+.pick{display:inline-flex;padding:4px;border-radius:99px;background:var(--soft);gap:4px}
+.pick label{position:relative;cursor:pointer}
+.pick input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer;margin:0}
+.pick span{display:block;padding:10px 18px;border-radius:99px;font-size:16px;line-height:24px}
+.pick input:checked+span{background:var(--ink);color:var(--bg)}.pick input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.drop{outline:3px dashed var(--gold);outline-offset:-10px}
+#out{list-style:none;padding:0;margin-top:18px}
+#out li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;padding:11px 0;border-top:1px solid var(--line);line-height:1.6}
+#out em{font-style:normal;font-weight:600;font-size:14px;line-height:1.5;padding:3px 11px;border-radius:99px;height:max-content;min-width:64px;text-align:center;background:var(--soft)}
+#out .ok em{background:var(--ink);color:var(--bg)}#out .bad em{background:var(--bad);color:var(--bg)}#out .mid em{box-shadow:inset 0 0 0 1.5px var(--gold);color:var(--gold);background:none}
+#out li button{margin:3px 10px 3px 0;min-height:36px}
+#box .btn.full{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+#cutbox{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:center}
+#cutbox img{max-height:200px;margin:auto;background:var(--see)}
+[hidden]{display:none!important}
+.note{font-size:16px;color:var(--mut)}
+@media(max-width:820px){.check{grid-template-columns:minmax(0,1fr)}.stage{min-height:430px}.stage .fr{height:340px}.stage .hang{--h:340px}}
+.spin{margin-top:22px;border-radius:18px;background:#e6d9e2;overflow:hidden}.spin img{width:100%}
+
+/* problems, help */
+.fix{margin-top:26px;border-top:1px solid var(--line)}
+.fix>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:4px 36px;padding:16px 0;border-bottom:1px solid var(--line)}
+.fix p+p{color:var(--mut)}.fix p:first-child{font-weight:600}
+@media(max-width:700px){.fix>div{grid-template-columns:minmax(0,1fr)}}
+footer{background:#17161c;color:#f4f1ee}
+footer .lead,footer .note{color:#c9c3d0}
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:28px}
+.ways a{display:grid;gap:2px;padding:22px 24px;border-radius:20px;background:#26242d;text-decoration:none}
+.ways a:hover{background:#312e39}.ways b{font:600 22px/1.4 var(--head)}.ways span{direction:ltr;text-align:right;font-size:18px;color:#e2c48e}
+.end{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;margin-top:44px;padding-top:26px;border-top:1px solid #3a3741}.end img{height:52px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<nav aria-label="أقسام الدليل"><div>
+<img src="img/logo-dark.svg" alt="سدى" width="112" height="46">
+<div class="scroll"><a href="#start">البداية</a><a href="#home">الصفحة الرئيسية</a><a href="#photos">صور الموديل</a><a href="#products">المنتجات</a><a href="#settings">الإعدادات</a><a href="#fix">حل المشاكل</a><a href="#support">الدعم</a></div>
+</div></nav>
+
+<header><div>
+<div>
+<h1>دليل ثيم سدى عباية</h1>
+<p class="lead">ركّب الثيم، ورتّب صفحتك الرئيسية، وجهّز صور عباياتك للموديل. الصور تأخذ أغلب الوقت، فابدأ بها.</p>
+<div class="go"><a class="btn full" href="#photos">جهّز صور الموديل</a><a class="btn" href="#start">ركّب الثيم</a></div>
+<div class="dots" id="dots" role="group" aria-label="اختر عباية"></div>
+</div>
+<div class="pair">
+<div class="rod"></div>
+<figure class="h"><div class="hang" id="hh"><svg viewBox="-55 0 110 56" aria-hidden="true"><path d="M0 25C9 25 14 32 38 49Q41 53 36 53C20 45 12 39 0 39S-20 45-36 53Q-41 53-38 49C-14 32-9 25 0 25Z"/><path d="M0 26V20C0 14 7.5 14 7.5 7.5A7.5 7.5 0 1 0-7.5 7"/></svg><img id="hung" src="img/toot-hung.webp" alt="عباية توت معلّقة بخلفية شفافة"></div></figure>
+<figure class="w"><img id="worn" src="img/toot-worn.webp" alt="الموديل لابسة عباية توت بخلفية شفافة"></figure>
+<p class="a">الموديل لابسة العباية</p><p class="c">العباية معلّقة</p>
+</div>
+</div></header>
+
+<section id="start"><div class="two">
+<div>
+<h2>جهّز هذه الأشياء أولًا</h2>
+<ul class="tick" id="ticks">
+<li><label><input type="checkbox" id="t1"><span>منتجاتك مضافة في سلة بصورها وأسعارها وكمياتها</span></label></li>
+<li><label><input type="checkbox" id="t2"><span>من عباية إلى خمس عبايات للموديل، ولكل واحدة صورتان بخلفية شفافة</span></label></li>
+<li><label><input type="checkbox" id="t3"><span>صورة طولية لكل قسم من أقسام متجرك</span></label></li>
+<li><label><input type="checkbox" id="t4"><span>شعارك بخلفية شفافة</span></label></li>
+<li><label><input type="checkbox" id="t5"><span>جدول مقاساتك</span></label></li>
+<li><label><input type="checkbox" id="t6"><span>رقم واتساب المتجر</span></label></li>
+</ul>
+</div>
+<div>
+<h2>ركّب الثيم وافتح المحرر</h2>
+<ol>
+<li>في متجر ثيمات سلة اختر «سدى عباية» ثم اضغط <b>شراء</b>. وإذا أردت أن تراه على متجرك أولًا فاضغط <b>تجربة الثيم</b>.</li>
+<li>في لوحة التحكم افتح <span class="path">المتجر وقنوات البيع<i>›</i>تصميم المتجر</span>. تجد نسخة الثيم هناك.</li>
+<li>اضغط <b>تخصيص</b> بجانب النسخة. كل ما في هذا الدليل يتم من هذا المحرر، بدون كود.</li>
+<li>بعد كل تعديل اضغط <b>حفظ التغييرات</b>، وشاهد النتيجة من <b>معاينة</b>.</li>
+<li>عندما يعجبك الشكل اضغط <b>نشر</b> ليظهر الثيم لعملائك.</li>
+</ol>
+<p class="note">شرح سلة لمحرر الثيم: <a href="https://help.salla.sa/article/2028072278">إدارة وتخصيص تصميم الثيم</a></p>
+</div>
+</div></section>
+
+<section id="home" class="soft"><div>
+<h2>رتّب الصفحة الرئيسية</h2>
+<p class="lead">في المحرر افتح <span class="path">صفحات المتجر<i>›</i>عناصر الصفحة<i>›</i>الصفحة الرئيسية</span>، واضغط <b>إضافة عنصر جديد</b>، وأضف هذه العناصر الثلاثة بالترتيب. الثيم مصمّم حولها، ولتغيير مكان أي عنصر اسحبه.</p>
+<div class="phones">
+<figure><div class="screen"><img src="img/home-try.jpg" alt="شاشة جرّبيها على الموديل على الجوال"></div><figcaption><b>جرّبيها على الموديل</b>أول شاشة يراها العميل</figcaption></figure>
+<figure><div class="screen"><img src="img/home-rail.jpg" alt="بطاقة المختارات ترتفع فوق شاشة الموديل على الجوال"></div><figcaption><b>العلّاقة</b>بطاقة ترتفع فوق الموديل</figcaption></figure>
+<figure><div class="screen"><img src="img/home-categories.jpg" alt="شاشة الأقسام على الجوال"></div><figcaption><b>بطاقات الأقسام</b>صور أو فيديو قصير</figcaption></figure>
+<figure><div class="screen"><img src="img/home-grid.jpg" alt="شبكة العبايات على الجوال"></div><figcaption><b>شبكة العبايات</b>تصفية وترتيب من زر واحد</figcaption></figure>
+</div>
+
+<div class="block"><div><h3>جرّبيها على الموديل</h3><p>ضعه أول عنصر في الصفحة. يعرض عباياتك على الموديل، ثم معلّقة تحت عنوان «المختارات»: شاشة كاملة على الكمبيوتر، وبطاقة بيضاء ترتفع فوق الموديل على الجوال.</p><img class="panel" src="img/editor-tryon.webp" alt="خانات عنصر جرّبيها على الموديل في المحرر" width="478" height="713"></div>
+<dl class="f">
+<div><dt>العنوان</dt><dd>اتركه فاضيًا ويظهر «اختاري عبايتك وشوفيها ملبوسة».</dd></div>
+<div><dt>عرض العلّاقة</dt><dd>يُظهر «المختارات». تحتاج إلى عبايتين أو أكثر.</dd></div>
+<div><dt>العبايات المختارة</dt><dd>من عباية إلى خمس. افتح كل عباية واملأ الخانات التالية.</dd></div>
+<div><dt>المنتج</dt><dd>منه يأتي الاسم والسعر والمقاسات والرابط.</dd></div>
+<div><dt>صورة الموديل لابسة العباية</dt><dd>مطلوبة. العباية التي بدون هذه الصورة لا تظهر.</dd></div>
+<div><dt>صورة العباية معلّقة</dt><dd>للعلّاقة. إذا تركتها فاضية تظهر صورة الموديل مكانها.</dd></div>
+<div><dt>لون خلفية الشاشة مع هذي العباية</dt><dd>لون فاتح وهادئ. في الدليل <a href="#tones">ألوان جاهزة للنسخ</a>.</dd></div>
+<div><dt>وصف قصير، القماش، القصّة</dt><dd>تظهر بجانب العلّاقة على الكمبيوتر. الوصف حتى 120 حرفًا، والقماش والقصّة حتى 60.</dd></div>
+<div><dt>صورة اللف 1 إلى 4</dt><dd>اختيارية، وتجعل الموديل <a href="#spin">تلفّ 360 درجة</a>.</dd></div>
+</dl></div>
+
+<div class="block"><div><h3>بطاقات الأقسام</h3><p>على الكمبيوتر أجمل شكل مع ست بطاقات، وعلى الجوال تُسحب بالإصبع.</p></div>
+<dl class="f">
+<div><dt>البطاقات</dt><dd>من 2 إلى 12 بطاقة.</dd></div>
+<div><dt>اسم القسم</dt><dd>حتى 30 حرفًا. كلمة واحدة أجمل.</dd></div>
+<div><dt>الرابط</dt><dd>اختر التصنيف. إذا كان فيه 16 منتجًا أو أقل يظهر عدد القطع على البطاقة.</dd></div>
+<div><dt>الصورة</dt><dd>طولية، 800×1400 بكسل.</dd></div>
+<div><dt>رابط فيديو (اختياري)</dt><dd>رابط مباشر لملف mp4 قصير بدون صوت. روابط يوتيوب وإنستقرام لا تعمل هنا.</dd></div>
+<div><dt>خلفية حرير</dt><dd>قماش فاتح يتحرك بهدوء خلف البطاقات.</dd></div>
+</dl></div>
+
+<div class="block"><div><h3>شبكة العبايات</h3><p>التصفية بالمقاس والسعر والترتيب تظهر وحدها من أربع قطع فأكثر.</p></div>
+<dl class="f">
+<div><dt>المنتجات</dt><dd>الأحدث، أو منتجات أختارها، أو تصنيف، أو التخفيضات.</dd></div>
+<div><dt>عدد القطع</dt><dd>من 2 إلى 24.</dd></div>
+<div><dt>رابط «عرض الكل»</dt><dd>اختر التصنيف الذي فيه كل عباياتك.</dd></div>
+</dl></div>
+<p class="lead" style="margin-top:40px">بعدها أضف ما تحتاجه: في الثيم 11 عنصرًا آخر، منها صور متحركة وروابط سريعة والماركات التجارية وآراء العملاء والمدونة، ومعها عناصر سلة الأساسية.</p>
+</div></section>
+
+<section id="photos"><div>
+<h2>جهّز صور الموديل</h2>
+<p class="lead">كل عباية على الموديل تحتاج صورتين بخلفية شفافة. هاتان الصورتان تصنعان أول شاشة في متجرك.</p>
+<table>
+<thead><tr><td></td><th scope="col">الموديل لابسة العباية</th><th scope="col">العباية معلّقة</th></tr></thead>
+<tbody>
+<tr><th scope="row">ماذا يظهر</th><td>الجسم كاملًا، من الرأس إلى القدم</td><td>العباية وحدها بدون علّاقة، لأن الثيم يرسمها</td></tr>
+<tr><th scope="row">المقاس</th><td>650×2000 بكسل</td><td>700×1500 بكسل</td></tr>
+<tr><th scope="row">الصيغة</th><td>PNG أو WebP بخلفية شفافة</td><td>PNG أو WebP بخلفية شفافة</td></tr>
+<tr><th scope="row">حجم الملف</th><td>أقل من 500 كيلوبايت</td><td>أقل من 500 كيلوبايت</td></tr>
+</tbody></table>
+
+<div class="two">
+<div><h3>صوّر الموديل</h3>
+<ul class="b">
+<li>صوّر العبايات كلها بنفس الموديل والمكان والوقفة. عندما تبدّل العميلة العباية لا يتغيّر أمامها إلا القماش.</li>
+<li>ثبّت الكاميرا على حامل بارتفاع الخصر، وابتعد ثلاثة أمتار أو أكثر، وقرّب بعدسة 2x بدل الاقتراب.</li>
+<li>اترك مسافة صغيرة بين الذراعين والجسم حتى تبان الأكمام، وخلّ القدمين ظاهرتين.</li>
+<li>اختر خلفية سادة لونها بعيد عن لون العباية: رمادي فاتح للسوداء، ورمادي غامق للفاتحة.</li>
+<li>ضوء ناعم من الجهتين، بدون ظل قوي.</li>
+</ul></div>
+<div><h3>صوّر العباية معلّقة</h3>
+<ul class="b">
+<li>اكوِ العباية وعلّقها مقفولة على علّاقة رفيعة.</li>
+<li>صوّرها من الأمام مباشرة، والكاميرا عند منتصف طولها.</li>
+<li>خلّ الكمّين ينزلان بنفس الشكل على الجهتين، حتى تبقى العباية متوازنة تحت العلّاقة.</li>
+</ul></div>
+</div>
+
+<h3>أزل الخلفية</h3>
+<p>أداة <a href="https://www.adobe.com/express/feature/image/remove-background">Adobe Express</a> تزيل الخلفية وتنزّل الصورة PNG شفافة، ويكفيها حساب مجاني. وفي كانفا تجد «إزالة الخلفية» ضمن الاشتراك المدفوع. راجع أطراف الأكمام والذيل بعد الإزالة، خصوصًا في العبايات السوداء، وامسح العلّاقة من صورة العباية المعلّقة. ولا تحفظ الصورة JPG، لأن JPG لا يحفظ الشفافية.</p>
+
+<h3>قصّ الصورة على الحدود</h3>
+<p>الثيم يوقف الموديل على الأرض من آخر الصورة، ويعلّق العباية من أولها. أي فراغ زائد يغيّر مكانها وحجمها. الإطار المنقّط هنا هو حدود الصورة.</p>
+<div class="shots" id="shots"></div>
+
+<h3 id="tones">اختر لون الخلفية</h3>
+<p>لكل عباية لون يملأ الشاشة خلفها. اختر لونًا فاتحًا وهادئًا قريبًا من لون القماش. هذه ألوان متجر سدى التجريبي، اضغط أي لون لنسخه.</p>
+<div class="tones" id="tonelist"></div>
+
+<h3 id="check">افحص صورتك قبل رفعها</h3>
+<p>اختر الصورة وشاهدها كما يضعها الثيم. الصورة تبقى في جهازك ولا تُرسل إلى أي مكان.</p>
+<div class="check" id="box">
+<div class="stage" id="stage"></div>
+<div class="side">
+<div class="pick" role="radiogroup" aria-label="نوع الصورة"><label><input type="radio" name="kind" id="k1" value="worn" checked><span>الموديل</span></label><label><input type="radio" name="kind" id="k2" value="hung"><span>العباية معلّقة</span></label></div>
+<div class="act"><button class="btn full small" id="choose" type="button">اختر صورة من جهازك</button><input type="file" id="file" accept="image/png,image/webp,image/jpeg" hidden><button class="btn small" id="cut" type="button" hidden>قصّها على الحدود</button></div>
+<p class="note" id="what" aria-live="polite" style="margin-top:14px"></p>
+<ul id="out"></ul>
+<div id="cutbox" hidden><img id="cutimg" alt="صورتك بعد القص"><p class="note" id="cuttext"></p></div>
+</div>
+</div>
+
+<h3 id="spin">اللف 360 درجة (اختياري)</h3>
+<p>بدون صور اللف تقف الموديل ثابتة، وكل شيء آخر يعمل. إذا أردت أن تلفّ فأعطِ هذه المواصفات لمصمّم.</p>
+<div class="spin"><img src="img/spin.webp" alt="ثماني زوايا من دوران الموديل" width="960" height="400" loading="lazy"></div>
+<div class="two" style="margin-top:26px">
+<ul class="b">
+<li>صوّر الموديل وهي تدور دورة كاملة ببطء، والكاميرا ثابتة.</li>
+<li>خذ من الدورة 116 زاوية متساوية، أو أي عدد يقبل القسمة على 4، وأزل الخلفية من كل زاوية.</li>
+<li>الزاوية الأولى من الأمام، وبنفس وقفة «صورة الموديل لابسة العباية».</li>
+</ul>
+<dl class="f">
+<div><dt>الزاوية الواحدة</dt><dd>289×960 بكسل، والقدم عند آخرها</dd></div>
+<div><dt>كل صورة من الأربع</dt><dd>2312×3840 بكسل، فيها 8 أعمدة و4 صفوف، WebP شفافة</dd></div>
+<div><dt>ترتيب الزوايا</dt><dd>صورة 1 فيها الزوايا 0 و4 و8، وصورة 2 فيها 2 و6 و10، وصورة 3 فيها 1 و5 و9، وصورة 4 فيها 3 و7 و11، وهكذا إلى النهاية</dd></div>
+<div><dt>عدد زوايا اللف</dt><dd>اكتب العدد الكامل، مثل 116. الأقل 8 والأكثر 128</dd></div>
+</dl></div>
+</div></section>
+
+<section id="products" class="soft"><div>
+<h2>اضبط المنتجات والمقاسات</h2>
+<p class="lead">شكل صفحة المنتج يعتمد على خيارات المنتج في سلة. اضبطها هكذا لتظهر الألوان دوائر والمقاسات مربعات.</p>
+<dl class="f" style="margin-top:28px">
+<div><dt>صور المنتج</dt><dd>طولية بنسبة 2:3، مثل 1000×1500 بكسل، ثلاث صور أو أكثر. الصورة الثانية تظهر على بطاقة المنتج عند مرور الفأرة.</dd></div>
+<div><dt>خيار المقاس</dt><dd>سمّه <b>المقاس</b>. الثيم يعرفه من كلمة «مقاس» أو «قياس» في اسمه، وبها تعمل التصفية بالمقاس.</dd></div>
+<div><dt>خيار اللون</dt><dd>اجعل نوعه <b>لون</b>، وحدد لونًا لكل قيمة، واجعل واحدة منها افتراضية.</dd></div>
+<div><dt>الإضافات</dt><dd>مثل الكبّاسات: اجعلها غير إجبارية، حتى يضيف زر السلة العباية مباشرة من شاشة الموديل.</dd></div>
+<div><dt>الكميات</dt><dd>اكتب كمية كل مقاس. من ثلاث حبات وأقل يكتب الثيم «باقي» على المقاس، والمقاس الذي نفد يظهر باهتًا.</dd></div>
+<div><dt>جدول المقاسات</dt><dd>من <span class="path">المنتجات<i>›</i>إدارة التصنيفات والخيارات<i>›</i>جداول المقاسات</span> أنشئ الجدول واربطه بمنتجاتك، وشغّل <b>عرض جدول القياس في المتجر</b>. يظهر رابط «دليل المقاسات» بجانب المقاسات.</dd></div>
+</dl>
+</div></section>
+
+<section id="settings"><div>
+<h2>الشعار والألوان وبقية الإعدادات</h2>
+<div class="block"><div><h3>رأس الصفحة</h3><p>من محرر الصفحة الرئيسية افتح <span class="path">رأس الصفحة<i>›</i>إعدادات رأس الصفحة</span>.</p><img class="panel" src="img/editor-header.webp" alt="خيارات رأس الصفحة في المحرر" width="478" height="690" loading="lazy"></div>
+<dl class="f">
+<div><dt>كلمة الشعار</dt><dd>اكتب اسم متجرك ليظهر بخط العناوين، أو اتركها فاضية ليظهر شعارك.</dd></div>
+<div><dt>رسمة الشعار بجنب الكلمة</dt><dd>تضع شعارك صغيرًا بجانب الكلمة. الأنسب شعار مربّع بخلفية شفافة.</dd></div>
+<div><dt>روابط أعلى الصفحة</dt><dd>«أقسام الصفحة الرئيسية» أو «قائمة المتجر» من لوحة التحكم.</dd></div>
+<div><dt>عبارات الشريط الأسود</dt><dd>عبارة في كل سطر، حتى ست عبارات. اتركها فاضية ويختفي الشريط.</dd></div>
+<div><dt>كود الخصم في الشريط</dt><dd>أنشئ الكوبون في سلة أولًا، ثم اكتب كوده هنا. تضغط العميلة الشريط فيتفعّل الكود في سلتها، أو يُنسخ لها إذا كانت السلة فاضية.</dd></div>
+<div><dt>تخطيط رأس الصفحة</dt><dd>«الافتراضي» يضع كل شيء في سطر واحد. «المبسّط» يضع الشعار في المنتصف وقائمة منسدلة.</dd></div>
+</dl></div>
+<div class="block"><div><h3>تذييل الصفحة</h3><p>من محرر الصفحة الرئيسية افتح <span class="path">تذييل الصفحة<i>›</i>إعدادات تذييل الصفحة</span>.</p></div>
+<dl class="f">
+<div><dt>الوضع الداكن</dt><dd>تجده تحت «خيارات أسفل الصفحة»، ويجعل أسفل الصفحة داكنًا.</dd></div>
+</dl></div>
+<div class="block"><div><h3>إعدادات الثيم العامة</h3><p>تجدها في المحرر تحت أيقونة الترس، «خيارات التصميم»، وتُطبّق على كل الصفحات.</p></div>
+<dl class="f">
+<div><dt>خط العناوين</dt><dd>«أنيق (المسيري)» أو خط المتجر.</dd></div>
+<div><dt>لون الأزرار والروابط</dt><dd>أسود، أو لون المتجر من هويته.</dd></div>
+<div><dt>الحركة</dt><dd>كيس التسوّق، والانتقال بين الصفحات، والتمرير الناعم: لكل واحدة مفتاح. الثيم يوقف الحركة وحده لمن أوقفها في جهازه.</dd></div>
+<div><dt>عدّاد الكمية في صفحة المنتج</dt><dd>مغلق، فتُضاف حبة واحدة. افتحه إذا كان عملاؤك يطلبون أكثر من حبة.</dd></div>
+<div><dt>إظهار المتبقي القليل</dt><dd>يكتب «باقي حبتين» على المقاس. أغلقه إذا كنت لا تريد عرض المخزون.</dd></div>
+</dl></div>
+</div></section>
+
+<section id="fix" class="soft"><div>
+<h2>مشاكل وحلولها</h2>
+<div class="fix">
+<div><p>الموديل تظهر داخل مربع ملوّن</p><p>خلفية الصورة ليست شفافة. أزل الخلفية واحفظها PNG أو WebP، وليس JPG.</p></div>
+<div><p>الموديل تطفو فوق الأرض، أو أصغر من غيرها</p><p>في الصورة فراغ تحت القدم أو فوق الرأس. قصّها على الحدود، أو استخدم <a href="#check">فحص الصورة</a>.</p></div>
+<div><p>حجم الموديل يتغيّر عند تبديل العباية</p><p>الصور ليست بنفس القص والوقفة. اجعلها كلها من الرأس إلى القدم وبنفس المقاس.</p></div>
+<div><p>عباية مختارة لا تظهر</p><p>خانة «صورة الموديل لابسة العباية» فاضية.</p></div>
+<div><p>العلّاقة لا تظهر</p><p>عندك عباية واحدة فقط، أو «عرض العلّاقة» مغلق.</p></div>
+<div><p>«المختارات» لا ترتفع فوق الموديل</p><p>هذه الحركة للجوال فقط، وتتوقف في جوال مفعّل فيه «تقليل الحركة». عندها تظهر «المختارات» بعد شاشة الموديل كأي قسم.</p></div>
+<div><p>علّاقتان فوق العباية</p><p>امسح العلّاقة من صورتك، فالثيم يرسم واحدة.</p></div>
+<div><p>زر «أضيفي للسلة» يفتح صفحة المنتج</p><p>في المنتج خيار إجباري غير المقاس. حدد لونًا افتراضيًا، واجعل الإضافات غير إجبارية.</p></div>
+<div><p>التصفية بالمقاس لا تظهر</p><p>اسم الخيار ليس فيه كلمة «مقاس»، أو في الشبكة أقل من أربع قطع.</p></div>
+<div><p>زر واتساب لا يظهر</p><p>احفظ رقم الواتساب في <span class="path">إعدادات المتجر<i>›</i>بيانات المتجر<i>›</i>قنوات خدمة العملاء</span>، فيظهر الزر وحده. وفي الصفحة الرئيسية على الجوال يظهر بعد أن تتجاوز العميلة شاشة الموديل و«المختارات».</p></div>
+<div><p>عدد القطع لا يظهر على بطاقة القسم</p><p>الرابط ليس تصنيفًا، أو فيه أكثر من 16 منتجًا.</p></div>
+<div><p>فيديو القسم لا يعمل</p><p>يحتاج رابطًا مباشرًا لملف mp4، وليس رابط صفحة.</p></div>
+<div><p>كود الشريط لا يتفعّل</p><p>الكوبون غير موجود في سلة أو انتهى، أو شروطه لا تنطبق على السلة.</p></div>
+<div><p>رابط «دليل المقاسات» لا يظهر</p><p>الجدول غير مربوط بالمنتج، أو «عرض جدول القياس في المتجر» مغلق.</p></div>
+</div>
+</div></section>
+
+<footer id="support"><div>
+<h2>تحتاج مساعدة؟</h2>
+<p class="lead">راسلنا وأرفق رابط متجرك وصورة للمشكلة. أما الطلبات والدفع والشحن واشتراك سلة فهي عند دعم سلة.</p>
+<div class="ways"><a href="https://wa.me/966540556033"><b>واتساب</b><span>+966 54 055 6033</span></a><a href="mailto:saad22560@gmail.com"><b>الإيميل</b><span>saad22560@gmail.com</span></a></div>
+<div class="end"><img src="img/logo-light.svg" alt="سدى" width="126" height="52"><p class="note">يشرح الإصدار 1.0.0 من الثيم، ديسمبر 2026</p></div>
+</div></footer>
+
+<script src="guide.js"></script>
+</body>
+</html>
